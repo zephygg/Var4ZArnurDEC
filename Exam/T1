@@ -1,0 +1,14 @@
+string = str(input("Please, provide a string. \n"))
+
+isPalindrome = bool
+
+for ch in range(len(string)):
+    if string[ch] == string[-(ch+1)]:
+        isPalindrome = True
+    else:
+        isPalindrome = False
+        break
+
+if isPalindrome == True:
+    print("The word IS palindrome! \n")
+else: print("The word is NOT palindrome! \n")
